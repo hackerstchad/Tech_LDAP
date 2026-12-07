@@ -3,16 +3,6 @@
 <img width="1248" height="832" alt="OIG1" src="https://github.com/user-attachments/assets/bfeb4b83-c915-4736-a3ed-4a01514ee0bf" />
 
 
-**TECH_LDAP** est un script Python pédagogique (en une seule page) qui explique en profondeur le protocole **LDAP** (Lightweight Directory Access Protocol), montre comment l'installer, comment le vérifier depuis le terminal, quelles commandes utiliser, où il est utilisé, et quelles ressources sont nécessaires.
-
-Il inclut aussi une **simulation LDAP intégrée** (annuaire en mémoire) pour voir le fonctionnement des opérations `bind/search/add/modify/delete/compare` sans avoir de serveur LDAP.
-
-## Contenu du projet
-
-- `TECH_LDAP.py` — script principal (guide + démo + vérification)
-- `requirements_ldap.txt` — dépendances Python
-- `README_TECH_LDAP.md` — ce fichier
-
 ## Fonctionnalités
 
 - Explication claire de LDAP : DN, DIT, attributs, objectClass, schema, bind, search, LDIF, réplication
