@@ -1,0 +1,8 @@
+# TECH_LDAP - dependances Python
+# Le script fonctionne sans dependance externe (mode demo + guide).
+# Installez 'rich' pour un affichage terminal stylise (recommande).
+
+rich>=13.7.0
+
+# Optionnel: pour tester une vraie connexion LDAP (commande --check)
+ldap3>=2.9.1
